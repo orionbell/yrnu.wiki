@@ -1,6 +1,6 @@
 # Lua
 
-`Rust` is not an easy language.
+`Rust` is not an easy language,
 for that reason `Yrnu` acts as a compiler for the `Lua` programing language,
 allowing you to use the `Yrnu` `Rust` crate using `Lua` binding to the functions and structures in the crate.
 
