@@ -1,4 +1,3 @@
-# The core module
 The core module provided a basic tools to handle IP and Mac addresses validation, defining a networks, getting local network interfaces information and more.
 ### Contents
 - [IpVersion](#IpVersion) 
