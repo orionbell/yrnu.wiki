@@ -1,13 +1,14 @@
 # The core module
 The core module provided a basic tools to handle IP and Mac addresses validation, defining a networks, getting local network interfaces information and more.
-### contents
+### Contents
 - [IpVersion](#IpVersion) 
 - [IpKind](#IpKind) 
 - [IpAddress](#IpAddress) 
 - [Mask](#Mask) 
 - [Network](#Network) 
 - [MacAddress](#MacAddress) 
-- [Interface](#Interface) 
+- [Interface](#Interface)
+
 ## IpVersion
 Global that present the two IP version
 
@@ -145,7 +146,7 @@ Global that present an IP address userdata.
 - version - `IpVersion`
 - kind - `IpKind`
 
-### methods
+### Methods
 - `get_octets`
   - **Description:** get the octets of the address
 
@@ -159,7 +160,7 @@ Global that present an IP address userdata.
   - **Arguments:** `self`
 
   - **Returns:** `string`
-### functions
+### Functions
 - `new`
   - **Description:** creates a new `IpAddress` instance
 
@@ -207,7 +208,7 @@ Global that present a network mask userdata.
 - prefix - `number`
 - num_of_hosts - `number`
 
-### functions
+### Functions
 - `new`
   - **Description:** creates a new `Mask` instance
 
@@ -247,7 +248,7 @@ Global that present a IP network userdata.
 - netid - `IpAddress`
 - mask - `Mask`
 
-### methods
+### Methods
 - `contains`
   - **Description:** check if a giving `IpAddress` is part of the network
 
@@ -266,7 +267,7 @@ Global that present a IP network userdata.
     - address - `string`
 
   - **Returns:** `boolean`, true if is part of the network false otherwise
-### functions
+### Functions
 - `new`
   - **Description:** creates a new `Network` instance
 
@@ -289,7 +290,7 @@ Global that present a mac address userdata.
 ### Properties
 - address - `string`
 
-### methods
+### Methods
 - `as_array`
   - **Description:** get the parts of the mac address
 
@@ -303,7 +304,7 @@ Global that present a mac address userdata.
   - **Arguments:** `self`
 
   - **Returns:** `table`
-### functions
+### Functions
 - `new`
   - **Description:** creates a new `MacAddress` instance
 
@@ -334,7 +335,7 @@ can be used to compare between to giving `MacAddress`s
 - ipv4 - `IpAddress`
 - ipv6 - `IpAddress`
 - mask - `Mask`
-### functions
+### Functions
 - `by_index`
   - **Description:** creates a new `Interface` instance as the local machine network interface with the giving index
 
