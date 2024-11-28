@@ -1,8 +1,11 @@
-# Lua
-
+## Introduction
 `Rust` is not an easy language,
 for that reason `Yrnu` acts as a compiler for the `Lua` programing language,
 allowing you to use the `Yrnu` `Rust` crate using `Lua` binding to the functions and structures in the crate.
+## Contect
+- [Variables](#Variables)
+- [Types](#Types)
+- [User Input](#User-input)
 
 `Lua` is a lightweight, high-level programming language created for embedded use in applications.
 Known for its simplicity and efficiency.
@@ -63,6 +66,12 @@ similarly we can use the `tostring` function to convert other types into a strin
 ```lua
 age = tostring(31)
 print(type(age))       -- string
+```
+
+### User input
+To get user input we can use the `Lua` `io` module and call the `read` function
+```lua
+local name = io.read()
 ```
 
 
